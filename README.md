@@ -1,8 +1,9 @@
 # Discord Local Music Bot
 
-> This project (code + docs) was built with the help of AI (Claude).
+> This project (code + docs) was built with the help of AI.
 
-A private, local Discord bot that plays music from a local folder in a voice channel. Runs entirely on your own machin.
+Note: I made this because the existing Discord music bots I found didn't support options i wanted (playing from a file) so I built my own instead.
+description - A private, local Discord bot that plays music from a local folder in a voice channel. Runs entirely on your own machin.
 
 ## Features
 
