@@ -1,0 +1,14 @@
+.env
+
+node_modules/
+
+music/*
+!music/.gitkeep
+
+playlists/*
+!playlists/.gitkeep
+
+.DS_Store
+Thumbs.db
+
+npm-debug.log*
